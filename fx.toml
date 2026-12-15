@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-nodaysidle-halide
+rotate_speed = 0
+glow_range = 8
+glow_power = 3
+glow_alpha = "40"
+dim = 0.12
+cursor_fx = "phosphor"
+ember_style = "drift"
+ember_flare = "A9E34B"
+ember_ember = "6FD3C7"
+ember_rust = "3F4440"

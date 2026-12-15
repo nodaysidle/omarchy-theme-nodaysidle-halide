@@ -12,6 +12,6 @@ tmp/
 .cache/
 
 # Agent local cache
-graft/
+/graft/
 .ship-out/
 .trail/cache/
