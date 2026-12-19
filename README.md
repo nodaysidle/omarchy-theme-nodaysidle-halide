@@ -24,7 +24,8 @@ Anchored in a pure neutral soot ground with silver structural frames and a solit
 | **Amber Stop** | `#D9B451` | Warning alerts |
 | **Oxide Red** | `#E05F5F` | Error states, failed authentications |
 | **Paper** | `#E6E8E6` | Primary typography (calibrated with faint green cast) |
-| **Fog** | `#5F6668` | Muted labels, secondary metadata, code comments |
+| **Fog** | `#5F6668` | Muted labels, secondary metadata |
+| **Fog Dim** | `#727B7D` | Code comments, dim text (AA 4.52:1) |
 
 ---
 
