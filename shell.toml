@@ -19,7 +19,7 @@ active-border-foreground = "#A9E34B"
 [controls]
 normal-color        = "#5F6668"
 normal-fill-alpha   = 0.04
-normal-border       = "#535E63"
+normal-border       = "#556166"
 normal-border-width = 1
 normal-border-alpha = 1.0
 
@@ -51,21 +51,21 @@ base-size = 10
 background       = "#060708"
 background-alpha = 1.0
 text             = "#E6E8E6"
-border           = "#535E63"
+border           = "#556166"
 border-alpha     = 1.0
 
 [tooltip]
 background       = "#060708"
 background-alpha = 1.0
 text             = "#E6E8E6"
-border           = "#535E63"
+border           = "#556166"
 border-alpha     = 1.0
 
 [notifications]
 background       = "#060708"
 background-alpha = 1.0
 text             = "#E6E8E6"
-border           = "#535E63"
+border           = "#556166"
 border-alpha     = 1.0
 urgency-low      = "#5F6668"
 urgency-normal   = "#A9E34B"
@@ -75,7 +75,7 @@ urgency-critical = "#E05F5F"
 background       = "#060708"
 background-alpha = 1.0
 text             = "#E6E8E6"
-border           = "#535E63"
+border           = "#556166"
 border-alpha     = 1.0
 fill             = "#A9E34B"
 
